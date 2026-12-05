@@ -18,9 +18,3 @@ A collection of computational research projects in **neuroscience, computational
 - **Bioinformatics:** Scanpy, AnnData, single-cell RNA sequencing
 - **Computational Methods:** Optimal transport, statistical modeling, image registration
 - **Data Analysis:** NumPy, pandas, SciPy, matplotlib
-
-## Notes
-
-These notebooks document selected computational workflows and analyses. Dataset processing, model development, and individual contributions vary by project; relevant details and acknowledgments are provided within individual project directories.
-
-Some projects involve collaborative research and externally developed datasets or frameworks.
