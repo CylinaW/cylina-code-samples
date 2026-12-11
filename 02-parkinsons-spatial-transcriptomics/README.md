@@ -1,7 +1,5 @@
 # Continuous Spatial Gene Expression Prediction in Parkinson's Disease Using Deep Learning
 
-## Overview
-
 This project investigates whether spatial gene-expression patterns in Parkinson's disease (PD) can be predicted directly from histological images using deep learning.
 
 I adapted a pretrained Nested U-Net++ architecture within the GigaTIME framework to predict continuous spatial maps of biologically defined gene-expression programs from histology image patches. The project examines whether morphological information captured in tissue images can provide insight into underlying molecular organization.
