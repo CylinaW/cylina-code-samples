@@ -1,10 +1,6 @@
 # Donor-Resolved Single-Cell Analysis of TDP-43 Dysfunction and Iron Dysregulation in ALS
 
-## Overview
-
 This project uses single-cell transcriptomic data to investigate gene-expression patterns associated with TDP-43 dysfunction, iron metabolism, ferroptosis, and cellular stress in amyotrophic lateral sclerosis (ALS).
-
-Rather than treating individual cells as independent observations, the analysis emphasizes donor-resolved comparisons across neuronal populations to examine variation in gene expression between individuals and disease groups.
 
 ## Gene Panels
 
@@ -40,7 +36,3 @@ The analysis examines genes associated with:
 The notebook processes a large sparse single-cell expression matrix containing approximately 185,741 cells and 36,503 genes.
 
 After normalization and gene-panel extraction, cells are stratified by donor and neuronal population, including corticospinal motor neurons (CSMN) and non-CSMN excitatory neurons. Donor-resolved visualizations and summary statistics are used to examine expression distributions and the fraction of cells expressing each gene.
-
-## Technologies
-
-Python · AnnData · HDF5 · SciPy · NumPy · Pandas · Sparse Matrix Processing · Single-Cell RNA Sequencing
