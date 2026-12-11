@@ -2,7 +2,7 @@
 
 This project uses single-cell transcriptomic data to investigate gene-expression patterns associated with TDP-43 dysfunction, iron metabolism, ferroptosis, and cellular stress in amyotrophic lateral sclerosis (ALS).
 
-## Gene Panels
+## Set-up
 
 The analysis examines genes associated with:
 
