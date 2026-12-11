@@ -1,14 +1,12 @@
 # Deep Learning-Based Prediction of Spatial Pathology in Alzheimer's Disease
 
-## Overview
-
 This project develops a computational pathology pipeline to investigate whether pathological marker distributions in Alzheimer's disease (AD) can be predicted from histological tissue images.
 
 Using Luxol fast blue (LFB)-stained whole-slide images as model inputs and immunohistochemistry (IHC) images as prediction targets, I implemented an image-processing and deep-learning workflow to predict the spatial distributions of multiple pathological markers.
 
-## Data
+## Dataset
 
-The project integrates LFB-stained tissue images with IHC measurements for five pathological markers:
+The project utilizes the SEA-AD dataset with 84 samples and integrates LFB-stained tissue images with IHC measurements for five pathological markers:
 
 - AT8: Phosphorylated tau
 - 6E10: Amyloid-beta
