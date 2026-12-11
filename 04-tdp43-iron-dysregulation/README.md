@@ -29,7 +29,6 @@ The analysis examines genes associated with:
 1. How do genes associated with iron metabolism and ferroptosis vary across ALS and control samples?
 2. What expression patterns are observed among genes associated with TDP-43 dysfunction?
 3. Do these patterns differ across neuronal populations?
-4. How much donor-level heterogeneity exists in the expression of genes associated with cellular stress and injury?
 
 ## Implementation
 
