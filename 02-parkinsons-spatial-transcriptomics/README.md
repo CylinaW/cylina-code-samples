@@ -6,7 +6,7 @@ I adapted a pretrained Nested U-Net++ architecture within the GigaTIME framework
 
 ## Dataset
 
-The analysis includes tissue samples representing three pathological groups:
+This project utilizes 10x Visium spatial transcriptomics data from ASAP-PMDBS, Scherzer Lab. Analysis includes tissue samples representing three pathological groups:
 
 - Healthy controls (HC)
 - Incidental Lewy body disease (ILBD)
@@ -22,6 +22,8 @@ Seven biologically defined gene-expression programs were examined:
 - Disease-Associated Microglia (DAM)
 - Lewy-associated molecular dysfunction from aggregates (LAMDA)
 
+Middle temporal gyrus (MTG), 34 samples.
+
 ## Methods
 
 - Histology image and spatial transcriptomic data integration
@@ -36,7 +38,3 @@ Seven biologically defined gene-expression programs were examined:
 ## Implementation
 
 The notebook covers data preparation, image and transcriptomic target alignment, model adaptation, training, and evaluation. Predicted spatial maps are evaluated using correlation-based and threshold-based metrics.
-
-## Technologies
-
-Python · PyTorch · Nested U-Net++ · Deep Learning · Spatial Transcriptomics · Image Processing
